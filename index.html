@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#29162f">
+<title>For My Princess ♡</title>
+<style>
+:root{--ink:#60354c;--rose:#a64f70;--gold:#c39a55;--paper:#fff8f0;--night:#241329;--muted:#90657b}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:28px 16px;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 10%,#74445f 0%,#45243e 37%,#241329 78%);overflow-x:hidden}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #b88a40;outline-offset:5px}button:disabled{cursor:default}.scene{width:min(100%,440px);position:relative;z-index:1;perspective:1800px}.topline{color:#f5d9cc;text-align:center;font:10px/1.4 system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;margin:0 0 17px}.book{position:relative;border-radius:10px 22px 22px 10px;box-shadow:0 35px 85px #100812a0,0 6px 12px #170b2070,5px 4px 0 #d3b69c,9px 7px 0 #8b5867;isolation:isolate}.page{position:relative;min-height:570px;border-radius:10px 22px 22px 10px;overflow:hidden;padding:25px 28px 28px;background:radial-gradient(ellipse at 50% 25%,#fffdf8,#fff4e8 70%,#f3dfd1);display:flex;flex-direction:column;align-items:center;text-align:center;transform-origin:left center}.page:before,.cover:before{content:'';position:absolute;inset:12px;border:1px solid #c7a56c77;border-radius:5px 16px 16px 5px;pointer-events:none}.page:after{content:'';position:absolute;top:0;bottom:0;left:0;width:13px;background:linear-gradient(90deg,#643b4c26,transparent);pointer-events:none}.cover{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px 25px;border-radius:10px 22px 22px 10px;overflow:hidden;text-align:center;background:radial-gradient(ellipse at 50% 35%,#ac5d79,#783b5b 56%,#4d2746);color:#fff3e5;transform-origin:left center;backface-visibility:hidden;transition:transform .95s cubic-bezier(.65,.05,.25,1),opacity .65s ease;box-shadow:inset 10px 0 20px #35172e55}.cover:before{border:1px solid #e5c587a0;inset:13px}.cover:after{content:'';position:absolute;inset:19px;border:1px solid #e5c5873d;border-radius:4px 12px 12px 4px;pointer-events:none}.book.open .cover{transform:rotateY(-166deg);opacity:0;pointer-events:none}.book:not(.open) .page{visibility:hidden}.book.open .page{visibility:visible}.corner{position:absolute;color:#e8c98c;font-size:25px;line-height:1;pointer-events:none}.tl{top:22px;left:24px}.tr{top:22px;right:24px}.bl{bottom:22px;left:24px}.br{bottom:22px;right:24px}.eyebrow{font:10px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.26em;color:#f5d7b0}.cover h1{font-weight:normal;font-size:clamp(37px,10vw,53px);line-height:1.02;margin:3px 0 0;text-shadow:0 3px 15px #4a183c88}.cover h1 em{font-weight:normal;color:#ffe1bd}.cover .subtitle{font-style:italic;font-size:16px;color:#f7dfd8;margin:0 0 8px}.ornament{width:172px;height:155px;filter:drop-shadow(0 6px 12px #3b183b55);overflow:visible}.cover .open-btn{border:1px solid #efcf99;background:#f5dfb9;color:#58334a;padding:13px 25px;border-radius:999px;font-size:15px;box-shadow:0 6px 20px #3b183b55;transition:transform .2s,background .2s;z-index:1}.open-btn:hover{transform:translateY(-2px);background:#ffedcd}.hint{font:10px system-ui,sans-serif;letter-spacing:.12em;color:#efd1d4;margin:5px 0 0}.page .smallcrown{width:48px;height:30px;margin:3px 0 5px}.page .eyebrow{color:#a47c48;font-size:9px}.page h2{font-size:clamp(27px,7vw,35px);font-weight:normal;margin:10px 0 6px;color:#883f60}.rule{display:flex;align-items:center;gap:9px;color:#c09754;margin:4px 0 12px;width:80%;font-size:12px}.rule:before,.rule:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,transparent,#c09754)}.rule:after{transform:rotate(180deg)}.letter{text-align:left;font-size:15px;line-height:1.65;width:100%;max-width:340px}.letter p{margin:0 0 11px}.letter .sign{font-style:italic;color:#925575;margin:0 0 10px}.question{font-size:23px;color:#883f60;margin:8px 0 13px;font-weight:normal;line-height:1.18}.choices{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;width:100%}.yes,.maybe,.copy{border-radius:999px;padding:11px 17px;font-size:14px;transition:transform .2s,background .2s}.yes{background:#9e4a6b;color:#fff9ef;border:1px solid #9e4a6b;box-shadow:0 4px 12px #a64f7033}.yes:hover,.copy:hover{background:#823c59;transform:translateY(-2px)}.maybe{background:transparent;border:1px solid #c9a2a8;color:#80516a}.maybe:hover{background:#f2e0df}.back{border:0;background:transparent;color:#8d6577;font:11px system-ui,sans-serif;letter-spacing:.08em;margin-top:auto;padding:15px 12px 0}.back:hover{text-decoration:underline}.footer{text-align:center;font:10px system-ui,sans-serif;color:#e5c6d1;letter-spacing:.15em;margin:22px 0 0}.dots{display:inline-flex;gap:6px;margin-right:7px;vertical-align:middle}.dot{display:block;width:6px;height:6px;border-radius:50%;background:#f4cf9e44}.dot.active{background:#f4cf9e}.stars{position:fixed;inset:0;overflow:hidden;pointer-events:none}.star{position:absolute;color:#ffe1ad;animation:twinkle var(--dur) ease-in-out infinite alternate;animation-delay:var(--delay);opacity:.55}.moon{position:fixed;right:8%;top:7%;font-size:85px;line-height:1;color:#e4bc8c;opacity:.2;transform:rotate(-20deg);pointer-events:none}.response{display:none;width:100%;padding:10px 0 0}.response.show{display:block;animation:appear .55s ease both}.response h2{font-size:31px}.response p{font-size:15px;line-height:1.6}.response .bigheart{font-size:55px;color:#aa5274;animation:heartbeat 1.5s ease-in-out infinite;display:block;margin:14px 0}.copy{background:#9e4a6b;color:#fff9ef;border:0}.response .copy-note{font:11px/1.5 system-ui,sans-serif;color:var(--muted)}.confetti{position:fixed;z-index:10;pointer-events:none;top:-40px;animation:fall var(--time) linear forwards;color:var(--color);font-size:var(--size)}.page.accepted .letter-content{display:none}.page.accepted .response{margin:auto 0}.page.accepted .back{margin-top:15px}.status{min-height:15px;font:11px system-ui,sans-serif;color:var(--muted);margin:9px 0 0}.letter-content{width:100%;display:flex;flex-direction:column;align-items:center}.cover .seal{position:absolute;width:34px;height:34px;border-radius:50%;background:#b75872;border:1px solid #e6b5a0;display:grid;place-items:center;left:calc(50% - 17px);bottom:27px;box-shadow:0 3px 6px #39182f55;color:#ffdec5;font-size:17px}@keyframes twinkle{from{opacity:.12;transform:scale(.65)}to{opacity:.85;transform:scale(1.1)}}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes heartbeat{0%,100%{transform:scale(1)}45%{transform:scale(1.12)}}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(480deg);opacity:0}}@media(max-width:380px){.page{padding:24px 22px;min-height:560px}.letter{font-size:14px}.question{font-size:21px}.cover .seal{bottom:23px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.confetti{display:none}}
+
+.maybe.runaway{position:absolute;z-index:5;margin:0;white-space:nowrap;background:#fff3eb;box-shadow:0 4px 14px #60354c22;transition:left .22s ease,top .22s ease,opacity .22s ease,transform .22s ease;touch-action:manipulation}.maybe.vanishing{opacity:0;transform:scale(.65);pointer-events:none}.maybe[hidden]{display:none}.maybe.runaway:hover{background:#fff3eb}
+</style>
+</head>
+<body>
+<div class="stars" id="stars" aria-hidden="true"></div><div class="moon" aria-hidden="true">☾</div>
+<main class="scene" aria-label="A love card for my princess">
+<p class="topline">A little piece of my heart</p>
+<div class="book" id="book">
+<section class="page" id="letterPage" aria-label="Page two: a love letter" inert>
+<svg class="smallcrown" viewBox="0 0 100 62" aria-hidden="true"><path d="M12 16 29 33 50 6 71 33 88 16 80 49H20Z" fill="#ead2a2" stroke="#b38b48" stroke-width="2" stroke-linejoin="round"/><path d="M22 54h56" stroke="#b38b48" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="6" r="4" fill="#b38b48"/></svg>
+<div class="letter-content" id="letterContent">
+<div class="eyebrow">From my heart to yours</div>
+<h2 id="letterHeading" tabindex="-1">My dearest Meli,</h2>
+<div class="rule" aria-hidden="true">♥</div>
+<!-- PERSONALIZE THE LETTER AND QUESTION BELOW -->
+<div class="letter">
+<p>If I could give you one thing in this world, it would be the chance to see yourself through my eyes. You would see just how beautiful you are to me.</p>
+<p>Somehow, even the simplest moments feel a little more magical when they're shared with you. Your smile is my favorite kind of sunshine, and talking to you is one of my favorite parts of the day.</p>
+<p>I would love to make more beautiful memories with you, to laugh together, and to see where our little fairytale takes us, learning each other's language.</p>
+<p class="sign">With all my affection, ♡</p>
+</div>
+<div class="rule" aria-hidden="true">✦</div>
+<h3 class="question">Will you be my girlfriend</h3>
+<div class="choices"><button class="yes" id="yesBtn">Yes, I'd love to ♡</button><button class="maybe" id="maybeBtn">Obviously no</button></div>
+</div>
+<div class="response" id="response" aria-live="polite" tabindex="-1"></div>
+<button class="back" id="backBtn">← Back to the cover</button>
+</section>
+<section class="cover" id="cover" aria-label="Page one: the cover">
+<span class="corner tl" aria-hidden="true">❦</span><span class="corner tr" aria-hidden="true">❦</span><span class="corner bl" aria-hidden="true">❦</span><span class="corner br" aria-hidden="true">❦</span>
+<div class="eyebrow">Once upon a time...</div>
+<svg class="ornament" viewBox="0 0 200 180" aria-hidden="true">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0c5"/><stop offset=".5" stop-color="#dcb36e"/><stop offset="1" stop-color="#a7763b"/></linearGradient><linearGradient id="heart" x2=".7" y2="1"><stop stop-color="#ffd9d0"/><stop offset="1" stop-color="#d98e9b"/></linearGradient></defs>
+<g fill="none" stroke="#e4c58e" stroke-width=".7" opacity=".8"><ellipse cx="100" cy="96" rx="76" ry="68" stroke-dasharray="1 5"/><path d="M37 132Q12 112 24 79M163 132Q188 112 176 79"/></g>
+<g fill="#f5d6a0"><path d="M25 42l2 7 7 2-7 2-2 7-2-7-7-2 7-2zM173 36l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM159 130l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM49 145l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="41" cy="69" r="2"/><circle cx="161" cy="69" r="2"/></g>
+<path d="M100 148C87 139 48 114 48 87 48 62 80 55 100 78 120 55 152 62 152 87 152 114 113 139 100 148Z" fill="url(#heart)" stroke="#f8d8bf" stroke-width="1.4"/>
+<path d="M65 84Q69 73 82 76" fill="none" stroke="#fff0df" stroke-linecap="round" stroke-width="3" opacity=".65"/>
+<g transform="rotate(-8 100 52)"><path d="M63 32 81 46 100 20 119 46 137 32 130 66H70Z" fill="url(#gold)" stroke="#ffe3a3" stroke-width="1.5" stroke-linejoin="round"/><path d="M72 71h56" stroke="#efcb87" stroke-width="5" stroke-linecap="round"/><circle cx="63" cy="31" r="4.5" fill="#fbe4b6"/><circle cx="100" cy="19" r="4.5" fill="#fbe4b6"/><circle cx="137" cy="31" r="4.5" fill="#fbe4b6"/><path d="M100 43l6 8-6 8-6-8z" fill="#ac4b6a" stroke="#ffe0b7"/></g>
+<path d="M72 158Q100 168 128 158" stroke="#e9c98f" fill="none"/><circle cx="100" cy="166" r="2" fill="#e9c98f"/>
+</svg>
+<h1>For My<br><em>Princess</em></h1>
+<p class="subtitle">Every fairytale begins with a little magic.</p>
+<button class="open-btn" id="openBtn">Open my heart <span aria-hidden="true">♡</span></button>
+<p class="hint">A special letter awaits inside</p>
+<div class="seal" aria-hidden="true">♥</div>
+</section>
+</div>
+<p class="footer"><span class="dots" aria-hidden="true"><span class="dot active" id="dot1"></span><span class="dot" id="dot2"></span></span><span id="pageLabel">PAGE 01 / 02</span> · MADE WITH LOVE</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);const book=$('book'),cover=$('cover'),page=$('letterPage'),response=$('response');let open=false;let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+for(let i=0;i<42;i++){let s=document.createElement('span');s.className='star';s.textContent=i%4===0?'✧':'·';s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';s.style.fontSize=(8+Math.random()*15)+'px';s.style.setProperty('--dur',(2+Math.random()*4)+'s');s.style.setProperty('--delay',(-Math.random()*5)+'s');$('stars').append(s)}
+function setOpen(value){open=value;book.classList.toggle('open',value);cover.inert=value;page.inert=!value;cover.setAttribute('aria-hidden',String(value));page.setAttribute('aria-hidden',String(!value));$('dot1').classList.toggle('active',!value);$('dot2').classList.toggle('active',value);$('pageLabel').textContent=value?'PAGE 02 / 02':'PAGE 01 / 02';if(value){requestAnimationFrame(()=> (page.classList.contains('accepted')?response:$('letterHeading')).focus({preventScroll:true}))}else{requestAnimationFrame(()=>$('openBtn').focus({preventScroll:true}))}}
+$('openBtn').addEventListener('click',()=>setOpen(true));$('backBtn').addEventListener('click',()=>{setOpen(false);setTimeout(()=>{if(!open)resetResponse()},reduced?0:700)});
+function resetResponse(){resetRunaway();page.classList.remove('accepted');response.classList.remove('show');response.replaceChildren()}
+function celebrate(){if(reduced)return;const colors=['#f4abc0','#f6d69c','#fff0dd','#c772a1'];for(let i=0;i<48;i++){const h=document.createElement('span');h.className='confetti';h.setAttribute('aria-hidden','true');h.textContent=i%3===0?'✦':'♥';h.style.left=Math.random()*100+'vw';h.style.setProperty('--time',(2.5+Math.random()*2.8)+'s');h.style.setProperty('--drift',(Math.random()*160-80)+'px');h.style.setProperty('--size',(10+Math.random()*17)+'px');h.style.setProperty('--color',colors[i%colors.length]);h.style.animationDelay=Math.random()*.65+'s';document.body.append(h);setTimeout(()=>h.remove(),6200)}}
+function showResponse(yes){resetRunaway();page.classList.add('accepted');response.classList.add('show');response.innerHTML=yes?'<span class="bigheart" aria-hidden="true">♥</span><div class="eyebrow">A new chapter begins</div><h2>You just made my day!</h2><p>I can’t wait to share a little adventure with you, princess. Here’s to our very own fairytale. ♡</p><button class="copy" id="copyBtn">Copy my reply ♡</button><p class="copy-note">Send your reply to the person who gave you this card.</p><div class="status" id="copyStatus" role="status"></div>':'<span class="bigheart" aria-hidden="true">♡</span><div class="eyebrow">At your own pace</div><h2>Of course, princess.</h2><p>There’s no pressure at all. I’m simply happy I got to tell you how I feel.</p><button class="maybe" id="returnBtn">Read the letter again</button>';response.focus({preventScroll:true});if(yes){celebrate();$('copyBtn').addEventListener('click',async()=>{let reply="Yes, I'd love to go on a date with you! ♡";try{await navigator.clipboard.writeText(reply);$('copyStatus').textContent='Copied! You can paste it into a message.'}catch{ $('copyStatus').textContent=reply;}})}else{$('returnBtn').addEventListener('click',()=>{resetResponse();$('letterHeading').focus({preventScroll:true})})}}
+const noBtn=$('maybeBtn');let escapes=0,lockedUntil=0,vanishTimer=0,hideTimer=0;
+function resetRunaway(){clearTimeout(vanishTimer);clearTimeout(hideTimer);escapes=0;lockedUntil=0;noBtn.hidden=false;noBtn.classList.remove('runaway','vanishing');noBtn.style.removeProperty('left');noBtn.style.removeProperty('top');}
+function runAway(e){
+  if(!open||escapes>=5||page.classList.contains('accepted')||performance.now()<lockedUntil)return;
+  const p=page.getBoundingClientRect(),b=noBtn.getBoundingClientRect(),margin=17;
+  const left=Math.max(margin,margin-p.left),right=Math.min(p.width-b.width-margin,innerWidth-p.left-b.width-margin);
+  const top=Math.max(margin,margin-p.top),bottom=Math.min(p.height-b.height-margin,innerHeight-p.top-b.height-margin);
+  if(right<left||bottom<top)return;
+  const x=e.clientX-p.left,y=e.clientY-p.top,oldX=b.left-p.left,oldY=b.top-p.top;
+  const protectedRects=[$('yesBtn'),$('backBtn')].map(el=>el.getBoundingClientRect());
+  const candidates=[];
+  for(let i=0;i<6;i++)for(let j=0;j<8;j++){
+    const nx=left+(right-left)*i/5,ny=top+(bottom-top)*j/7;
+    if(protectedRects.some(r=>p.left+nx<r.right+8&&p.left+nx+b.width>r.left-8&&p.top+ny<r.bottom+8&&p.top+ny+b.height>r.top-8))continue;
+    const distance=Math.hypot(nx+b.width/2-x,ny+b.height/2-y),travel=Math.hypot(nx-oldX,ny-oldY);
+    candidates.push({nx,ny,score:distance+travel*.35+Math.random()*40});
+  }
+  if(!candidates.length)return;
+  candidates.sort((a,b)=>b.score-a.score);const target=candidates[0];
+  if(!noBtn.classList.contains('runaway')){noBtn.style.left=oldX+'px';noBtn.style.top=oldY+'px';noBtn.classList.add('runaway');void noBtn.offsetWidth;}
+  escapes++;lockedUntil=performance.now()+250;noBtn.style.left=target.nx+'px';noBtn.style.top=target.ny+'px';
+  if(escapes===5){vanishTimer=setTimeout(()=>{noBtn.classList.add('vanishing');hideTimer=setTimeout(()=>{noBtn.hidden=true;},reduced?0:240);},reduced?0:240);}
+}
+noBtn.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')runAway(e)});
+noBtn.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'){e.preventDefault();runAway(e)}});
+noBtn.addEventListener('click',e=>{if(e.detail===0){showResponse(false)}else{e.preventDefault();runAway(e)}});
+$('yesBtn').addEventListener('click',()=>showResponse(true));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&open){setOpen(false);setTimeout(()=>{if(!open)resetResponse()},reduced?0:700)}});
+</script>
+</body></html>
